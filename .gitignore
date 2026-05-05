@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.session
+*.session-journal
+telegram_usernames.csv
+telegram_export_session.session
+telegram_export_session.session-journal

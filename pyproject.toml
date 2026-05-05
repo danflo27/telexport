@@ -1,0 +1,12 @@
+[project]
+name = "telexport"
+version = "0.1.0"
+description = "Export Telegram group member usernames to CSV via Telethon"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "telethon>=1.43.2,<2",
+]
+
+[tool.uv]
+package = false
